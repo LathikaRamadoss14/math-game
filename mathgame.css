@@ -1,0 +1,19 @@
+.number{
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 5px;
+}
+
+.container
+{
+    background-color: rgb(224, 219, 219);
+    text-align: center;
+    padding: 100px;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    border: 20px solid  rgb(224, 219, 219) ;
+    border-radius: 25px;
+}
